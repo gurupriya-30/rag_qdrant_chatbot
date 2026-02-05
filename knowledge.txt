@@ -1,0 +1,4 @@
+Qdrant is an open-source vector database designed for similarity search.
+It is commonly used in RAG-based chatbot systems.
+Qdrant supports fast nearest neighbor search using embeddings.
+Chatbots use Qdrant to retrieve relevant context before answering.
